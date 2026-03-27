@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Krishna Prakash👋
 
-<!--
-**SONU007KP/SONU007KP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA student | Aspiring AI/ML Engineer  
+🔭 Currently building **AI Study Mind** — an AI-powered study assistant  
+🌱 Learning: Flask, Gemini API, RAG  
+💼 Actively looking for internships / placements (2026)
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Python, Flask, SQLite
+- HTML, CSS, JavaScript
+- Machine Learning basics
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- 🧠 [AI Study Mind](https://github.com/SONU007KP/ai-study-mind) — AI-powered study assistant with Gemini API
+
+## 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/krishna-prakash-battula-02ab38281
